@@ -2,11 +2,24 @@
 
 ---
 
-## How to run:
-1. Pull the code
-1. Run `yarn install`
-1. Add .env file based on provided examples (in root and server folders). Also, `VITE_PROXY_API` need to have the same port as defined in `./server/.env` for variable `PORT`  
-1. Run `yarn dev` in root folder
+### Required Tools:
+
+1. Node v24.6.0; Better to use [NVM][https://github.com/nvm-sh/nvm]
+1. yarn 4 (with enabled corepack)
+1. If no corepack installed, run `npm install -g corepack`
+
+### Install and Run
+
+1. Clone the repo `git clone https://github.com/Neeeek/converter-app.git`
+1. Go to cloned folder `cd converter-app`
+1. Run package installation `yarn install`
+1. Copy `.env.example` and rename it to `.env` (on OS X `cp .env.example .env` in terminal)
+1. Go to server folder `cd server`
+1. Run package installation `yarn install`
+1. Copy `.env.example` and rename it to `.env` (on OS X `cp .env.example .env` in terminal)
+1. Open `./server/.env` file and add your `API_KEY` (how to get `API_KEY` in section **API Overview**)
+1. Go to root folder `cd ..`
+1. Run `yarn dev`
 
 ---
 
